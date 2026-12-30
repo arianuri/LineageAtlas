@@ -1,0 +1,32 @@
+name: Build & Test
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  windows-build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install stable Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Run unit tests
+        run: cargo test --release --locked
+
+      - name: Build release executable
+        run: cargo build --release --locked
+
+      - name: Upload release executable
+        uses: actions/upload-artifact@v4
+        with:
+          name: lineage-atlas-windows-x64
+          path: target/release/lineage-atlas.exe

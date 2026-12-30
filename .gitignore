@@ -1,0 +1,14 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Release binaries & compiled installers (published via GitHub Releases)
+/dist/
+
+# Editor & OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.log

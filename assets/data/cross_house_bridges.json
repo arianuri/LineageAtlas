@@ -1,0 +1,114 @@
+{
+  "bridges": [
+    {
+      "id": "br_tudor_habsburg_mary_philip",
+      "fromPersonId": "tud_mary_i",
+      "toPersonId": "hab_philip_ii",
+      "fromHouseId": "tudor",
+      "toHouseId": "habsburg",
+      "kind": "Marriage",
+      "year": 1554,
+      "label": "Mary I & Philip II",
+      "description": "Winchester Cathedral marriage (1554) uniting Tudor England and Habsburg Spain during Mary's reign."
+    },
+    {
+      "id": "br_tudor_british_margaret_james",
+      "fromPersonId": "tud_margaret_tudor",
+      "toPersonId": "bri_james_i",
+      "fromHouseId": "tudor",
+      "toHouseId": "british",
+      "kind": "Descent",
+      "year": 1603,
+      "label": "Tudor → Stuart/British",
+      "description": "Margaret Tudor's great-grandson James VI of Scotland inherited Elizabeth I's English throne in 1603."
+    },
+    {
+      "id": "br_habsburg_bourbon_maria_louis14",
+      "fromPersonId": "hab_maria_theresa_es",
+      "toPersonId": "bou_louis_xiv",
+      "fromHouseId": "habsburg",
+      "toHouseId": "bourbon",
+      "kind": "Marriage",
+      "year": 1660,
+      "label": "Maria Theresa & Louis XIV",
+      "description": "Treaty of the Pyrenees marriage (1660) connecting Spanish Habsburgs to the Sun King."
+    },
+    {
+      "id": "br_habsburg_bourbon_spain_succession",
+      "fromPersonId": "hab_charles_ii_es",
+      "toPersonId": "bou_philip_v_es",
+      "fromHouseId": "habsburg",
+      "toHouseId": "bourbon",
+      "kind": "Succession",
+      "year": 1700,
+      "label": "Spanish Crown Transfer",
+      "description": "Childless Charles II bequeathed Spain to his grand-nephew Philip of Anjou (Bourbon)."
+    },
+    {
+      "id": "br_habsburg_bourbon_marie_louis16",
+      "fromPersonId": "hab_marie_antoinette",
+      "toPersonId": "bou_louis_xvi",
+      "fromHouseId": "habsburg",
+      "toHouseId": "bourbon",
+      "kind": "Marriage",
+      "year": 1770,
+      "label": "Marie Antoinette & Louis XVI",
+      "description": "Famous 1770 alliance uniting Vienna and Versailles before the French Revolution."
+    },
+    {
+      "id": "br_medici_bourbon_marie_henry4",
+      "fromPersonId": "med_marie_medici",
+      "toPersonId": "bou_henry_iv",
+      "fromHouseId": "medici",
+      "toHouseId": "bourbon",
+      "kind": "Marriage",
+      "year": 1600,
+      "label": "Marie de' Medici & Henry IV",
+      "description": "Grand Ducal Florence united with the newly crowned Bourbon House of France."
+    },
+    {
+      "id": "br_british_romanov_alice_alexandra",
+      "fromPersonId": "bri_alice_uk",
+      "toPersonId": "rom_alexandra_feodorovna",
+      "fromHouseId": "british",
+      "toHouseId": "romanov",
+      "kind": "Descent",
+      "year": 1872,
+      "label": "Victoria's Lineage → Russia",
+      "description": "Princess Alice (daughter of Queen Victoria) was the mother of Empress Alexandra Feodorovna of Russia."
+    },
+    {
+      "id": "br_roman_ptolemaic_caesar_cleopatra",
+      "fromPersonId": "jc_julius_caesar",
+      "toPersonId": "pto_cleopatra_vii",
+      "fromHouseId": "julio-claudian",
+      "toHouseId": "ptolemaic",
+      "kind": "Alliance",
+      "year": -48,
+      "label": "Caesar & Cleopatra VII",
+      "description": "Political and romantic alliance between Rome and Alexandria (48–44 BCE), producing Caesarion."
+    },
+    {
+      "id": "br_roman_ptolemaic_caesar_caesarion",
+      "fromPersonId": "jc_julius_caesar",
+      "toPersonId": "pto_caesarion",
+      "fromHouseId": "julio-claudian",
+      "toHouseId": "ptolemaic",
+      "kind": "Descent",
+      "year": -47,
+      "label": "Paternal Link: Caesarion",
+      "description": "Cleopatra VII named Ptolemy XV Caesar ('Little Caesar') as Julius Caesar's biological son."
+    },
+    {
+      "id": "br_ottoman_habsburg_vienna_context",
+      "fromPersonId": "ott_suleiman_i",
+      "toPersonId": "hab_ferdinand_i",
+      "fromHouseId": "ottoman",
+      "toHouseId": "habsburg",
+      "kind": "Alliance",
+      "year": 1529,
+      "label": "Vienna Rivalry & Treaties",
+      "description": "Historic contemporaries defining the 16th-century struggle over Hungary and Central Europe."
+    }
+  ]
+}

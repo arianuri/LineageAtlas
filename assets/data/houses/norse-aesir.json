@@ -1,0 +1,52 @@
+{
+  "id": "norse-aesir",
+  "name": "Norse Aesir & Vanir",
+  "shortName": "Norse Gods",
+  "group": "Mythology",
+  "region": "Asgard & Nine Realms (Myth)",
+  "spanDisplay": "Mythic Era",
+  "startYear": -500,
+  "endYear": 1000,
+  "accentDark": "#63A3B5",
+  "accentLight": "#2C6575",
+  "motto": "Wisdom Before Ragnarök",
+  "summary": "From the world-ash Yggdrasil and the primordial frost-giants to Odin, Thor, Freyja, and Loki—the mythic lineages of the Poetic and Prose Eddas.",
+  "crestSymbol": "Rune",
+  "isMythological": true,
+  "rootPersonId": "nor_borr",
+  "people": [
+    { "id": "nor_borr", "name": "Borr", "houseId": "norse-aesir", "gender": "Male", "birthDisplay": "Primordial", "deathDisplay": "Mythic", "title": "Father of the First Aesir", "isMonarch": true, "isMythological": true, "monogram": "BR", "tagline": "Son of Búri who fathered Odin, Vili, and Vé.", "biography": "United with the giantess Bestla to bring forth the creators of Midgard.", "seat": "Ginnungagap" },
+    { "id": "nor_bestla", "name": "Bestla", "houseId": "norse-aesir", "gender": "Female", "birthDisplay": "Primordial", "deathDisplay": "Mythic", "title": "Frost-Giant Matriarch", "isMonarch": false, "isConsort": true, "isMythological": true, "monogram": "BS", "tagline": "Mother of Odin, Vili, and Vé.", "biography": "Bridged the primordial jötnar and the Aesir gods.", "seat": "Jötunheimr" },
+    { "id": "nor_njord", "name": "Njörðr", "houseId": "norse-aesir", "gender": "Male", "birthDisplay": "Mythic Era", "deathDisplay": "Immortal", "title": "Vanir God of Sea & Wind", "isMonarch": true, "isMythological": true, "monogram": "NJ", "tagline": "Wealthy patron of sailors and father of Freyr and Freyja.", "biography": "Joined Asgard as part of the peace treaty ending the Aesir–Vanir War.", "seat": "Nóatún" },
+    { "id": "nor_odin", "name": "Odin", "houseId": "norse-aesir", "gender": "Male", "birthDisplay": "Mythic Era", "deathDisplay": "Ragnarök", "title": "Allfather of Asgard", "isMonarch": true, "isMythological": true, "monogram": "OD", "epithet": "Allfather", "tagline": "Sacrificed an eye for wisdom and hung on Yggdrasil for the runes.", "biography": "Ruler of Valhalla flanked by ravens Huginn and Muninn, relentlessly seeking knowledge ahead of Ragnarök.", "seat": "Valaskjálf, Asgard" },
+    { "id": "nor_frigg", "name": "Frigg", "houseId": "norse-aesir", "gender": "Female", "birthDisplay": "Mythic Era", "deathDisplay": "Mythic", "title": "Queen of Asgard", "isMonarch": true, "isConsort": true, "isMythological": true, "monogram": "FR", "tagline": "Goddess of foresight, motherhood, and the weaving of clouds.", "biography": "Namesake of Friday; devoted mother of Baldr who knows every destiny yet speaks none.", "seat": "Fensalir, Asgard" },
+    { "id": "nor_thor", "name": "Thor", "houseId": "norse-aesir", "gender": "Male", "birthDisplay": "Mythic Era", "deathDisplay": "Ragnarök", "title": "God of Thunder", "isMonarch": false, "isMythological": true, "monogram": "TH", "tagline": "Wielder of Mjölnir and steadfast defender of Asgard and Midgard.", "biography": "Son of Odin and Jörð; fated to slay Jörmungandr at Ragnarök. Namesake of Thursday.", "seat": "Bilskirnir, Þrúðheimr" },
+    { "id": "nor_sif", "name": "Sif", "houseId": "norse-aesir", "gender": "Female", "birthDisplay": "Mythic Era", "deathDisplay": "Mythic", "title": "Goddess of Earth & Golden Grain", "isMonarch": false, "isConsort": true, "isMythological": true, "monogram": "SF", "tagline": "Famed for her golden hair forged by dwarves.", "biography": "Wife of Thor and symbol of fertile summer harvests.", "seat": "Þrúðheimr" },
+    { "id": "nor_baldr", "name": "Baldr", "houseId": "norse-aesir", "gender": "Male", "birthDisplay": "Mythic Era", "deathDisplay": "Before Ragnarök", "title": "God of Light & Peace", "isMonarch": false, "isMythological": true, "monogram": "BL", "tagline": "Most beloved of all gods; felled by mistletoe.", "biography": "Destined to return from Hel to lead the renewed world after Ragnarök.", "seat": "Breiðablik" },
+    { "id": "nor_tyr", "name": "Týr", "houseId": "norse-aesir", "gender": "Male", "birthDisplay": "Mythic Era", "deathDisplay": "Ragnarök", "title": "God of Justice & Law", "isMonarch": false, "isMythological": true, "monogram": "TY", "tagline": "Sacrificed his right hand to bind the wolf Fenrir.", "biography": "Courageous keeper of oaths and namesake of Tuesday.", "seat": "Asgard" },
+    { "id": "nor_heimdall", "name": "Heimdall", "houseId": "norse-aesir", "gender": "Male", "birthDisplay": "Mythic Era", "deathDisplay": "Ragnarök", "title": "Watchman of the Bifröst", "isMonarch": false, "isMythological": true, "monogram": "HD", "tagline": "Sleeps less than a bird and sounds Gjallarhorn at Ragnarök.", "biography": "All-seeing guardian of the rainbow bridge connecting Midgard and Asgard.", "seat": "Himinbjörg" },
+    { "id": "nor_freyr", "name": "Freyr", "houseId": "norse-aesir", "gender": "Male", "birthDisplay": "Mythic Era", "deathDisplay": "Ragnarök", "title": "Vanir Lord of Sunshine & Prosperity", "isMonarch": false, "isMythological": true, "monogram": "FY", "tagline": "Master of the collapsible ship Skíðblaðnir and golden boar.", "biography": "Twin brother of Freyja revered across Sweden for peace and bountiful harvests.", "seat": "Álfheimr" },
+    { "id": "nor_freyja", "name": "Freyja", "houseId": "norse-aesir", "gender": "Female", "birthDisplay": "Mythic Era", "deathDisplay": "Mythic", "title": "Vanir Goddess of Love, Magic & Battle", "isMonarch": false, "isMythological": true, "monogram": "FJ", "tagline": "Chooses half of the slain heroes for her hall Fólkvangr.", "biography": "Wearer of the Brísingamen necklace and teacher of seiðr magic to Odin.", "seat": "Sessrúmnir, Fólkvangr" },
+    { "id": "nor_loki", "name": "Loki", "houseId": "norse-aesir", "gender": "Male", "birthDisplay": "Mythic Era", "deathDisplay": "Ragnarök", "title": "Trickster & Blood-Brother of Odin", "isMonarch": false, "isMythological": true, "monogram": "LK", "tagline": "Shape-shifting mischief-maker both rescuing and endangering Asgard.", "biography": "Born of giants Farbauti and Laufey; father of Hel, Fenrir, Jörmungandr, and Sleipnir.", "seat": "Asgard / Unbound" },
+    { "id": "nor_hel", "name": "Hel", "houseId": "norse-aesir", "gender": "Female", "birthDisplay": "Mythic Era", "deathDisplay": "Mythic", "title": "Ruler of Helheim", "isMonarch": true, "isMythological": true, "monogram": "HL", "tagline": "Sovereign over the northern realm of the dead.", "biography": "Daughter of Loki appointed by Odin to preside over the Nine Realms' underworld.", "seat": "Helheim" },
+    { "id": "nor_fenrir", "name": "Fenrir", "houseId": "norse-aesir", "gender": "Male", "birthDisplay": "Mythic Era", "deathDisplay": "Ragnarök", "title": "The Monstrous Wolf", "isMonarch": false, "isMythological": true, "monogram": "FN", "tagline": "Bound by the silken fetter Gleipnir until the twilight of the gods.", "biography": "Son of Loki whose prophecy haunted Odin throughout the mythic age.", "seat": "Bound beneath Lyngvi" }
+  ],
+  "parentChild": [
+    { "parentId": "nor_borr", "childId": "nor_odin", "kind": "Biological" },
+    { "parentId": "nor_bestla", "childId": "nor_odin", "kind": "Biological" },
+    { "parentId": "nor_odin", "childId": "nor_thor", "kind": "Biological" },
+    { "parentId": "nor_odin", "childId": "nor_baldr", "kind": "Biological" },
+    { "parentId": "nor_frigg", "childId": "nor_baldr", "kind": "Biological" },
+    { "parentId": "nor_odin", "childId": "nor_tyr", "kind": "Biological", "notes": "Per Prose Edda tradition" },
+    { "parentId": "nor_odin", "childId": "nor_heimdall", "kind": "Biological" },
+    { "parentId": "nor_njord", "childId": "nor_freyr", "kind": "Biological" },
+    { "parentId": "nor_njord", "childId": "nor_freyja", "kind": "Biological" },
+    { "parentId": "nor_loki", "childId": "nor_hel", "kind": "Biological" },
+    { "parentId": "nor_loki", "childId": "nor_fenrir", "kind": "Biological" }
+  ],
+  "marriages": [
+    { "partnerAId": "nor_borr", "partnerBId": "nor_bestla" },
+    { "partnerAId": "nor_odin", "partnerBId": "nor_frigg" },
+    { "partnerAId": "nor_thor", "partnerBId": "nor_sif" }
+  ]
+}
