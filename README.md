@@ -9,12 +9,13 @@
 **Explore the royal dynasties, empires, and mythological pantheons of world history — natively in Rust & GPUI with Windows 11 Mica.**
 
 [![Release v1.0.0](https://img.shields.io/github/v/release/arianuri/LineageAtlas?style=flat-square&color=0078D4&label=release)](https://github.com/arianuri/LineageAtlas/releases/latest)
+[![Website](https://img.shields.io/badge/website-arianuri.github.io-0078D4?style=flat-square&logo=githubpages&logoColor=white)](https://arianuri.github.io/LineageAtlas/)
 [![Platform](https://img.shields.io/badge/platform-Windows%2011%20(x64)-0078D4?style=flat-square&logo=windows11&logoColor=white)](https://github.com/arianuri/LineageAtlas/releases/latest)
 [![Rust](https://img.shields.io/badge/built%20with-Rust%20%2B%20GPUI%200.3-DE5C28?style=flat-square&logo=rust&logoColor=white)](https://github.com/zed-industries/gpui)
 [![Data](https://img.shields.io/badge/live%20data-Wikidata%20SPARQL-339966?style=flat-square&logo=wikidata&logoColor=white)](https://www.wikidata.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
-[**Download Installer (.exe)**](https://github.com/arianuri/LineageAtlas/releases/latest) · [**Portable Edition**](https://github.com/arianuri/LineageAtlas/releases/latest) · [**Screenshots**](#-screenshots) · [**Build from Source**](#-building-from-source)
+[**Visit Website**](https://arianuri.github.io/LineageAtlas/) · [**Download Installer (.exe)**](https://github.com/arianuri/LineageAtlas/releases/latest) · [**Portable Edition**](https://github.com/arianuri/LineageAtlas/releases/latest) · [**Screenshots**](#-screenshots) · [**Build from Source**](#-building-from-source)
 
 </div>
 

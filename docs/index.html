@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LineageAtlas — Interactive Family Trees of World History</title>
+  <meta name="description" content="Explore famous royal dynasties, empires, and mythological pantheons of world history in a native Rust &amp; Zed GPUI Windows 11 Mica desktop app with live Wikidata discovery, cross-house pathfinding, timeline scrubber, and SVG/PNG export." />
+  <meta name="keywords" content="LineageAtlas, family tree app, genealogy, world history, dynasties, Rust, GPUI, Windows 11, Fluent UI, Mica, Wikidata, interactive tree" />
+  <meta property="og:title" content="LineageAtlas — Interactive Family Trees of World History" />
+  <meta property="og:description" content="Native Rust + GPUI Windows 11 Mica atlas with 15 curated dynasties, cross-house pathfinding, and live Wikidata discovery." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://arianuri.github.io/LineageAtlas/" />
+  <meta property="og:image" content="https://arianuri.github.io/LineageAtlas/images/banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-1" aria-hidden="true"></div>
+  <div class="ambient ambient-2" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="#top">
+        <img src="favicon.svg" alt="LineageAtlas icon" width="26" height="26" />
+        <span>LineageAtlas</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#gallery">Screenshots</a>
+        <a href="#dynasties">Dynasties</a>
+        <a href="#download">Download</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="ghost-btn" href="https://github.com/arianuri/LineageAtlas" target="_blank" rel="noopener">GitHub</a>
+        <a class="primary-btn small" id="navDownloadBtn" href="https://github.com/arianuri/LineageAtlas/releases/download/v1.0.0/LineageAtlas-Setup-1.0.0.exe">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <a class="release-pill" href="https://github.com/arianuri/LineageAtlas/releases/latest" target="_blank" rel="noopener">
+          <span class="dot"></span>
+          <span id="releaseLabel">v1.0.0 · Native Rust + GPUI · Windows 11 Mica</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <h1>Interactive family trees of world history.</h1>
+        <p class="hero-sub">
+          Explore 15 curated dynasties and pantheons completely offline — or discover and install new royal houses live from Wikidata — inside a fast, native Windows 11 Mica desktop app.
+        </p>
+        <div class="hero-cta">
+          <a class="primary-btn" id="heroInstallerBtn" href="https://github.com/arianuri/LineageAtlas/releases/download/v1.0.0/LineageAtlas-Setup-1.0.0.exe">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+            Download Installer (.exe)
+          </a>
+          <a class="secondary-btn" id="heroPortableBtn" href="https://github.com/arianuri/LineageAtlas/releases/download/v1.0.0/LineageAtlas-Portable-1.0.0.exe">
+            Portable Edition
+          </a>
+          <a class="ghost-btn" href="https://github.com/arianuri/LineageAtlas" target="_blank" rel="noopener">
+            View Source
+          </a>
+        </div>
+        <div class="trust-row">
+          <span>Windows 11 x64</span>
+          <span>•</span>
+          <span>7.1 MB Installer</span>
+          <span>•</span>
+          <span>No Admin Required</span>
+          <span>•</span>
+          <span>MIT License</span>
+        </div>
+      </div>
+
+      <div class="showcase">
+        <div class="showcase-tabs" role="tablist" aria-label="App views">
+          <button class="tab active" role="tab" data-src="images/home-dark.png" data-caption="Home — Dark Mica (125% Display Scale)" type="button">Home</button>
+          <button class="tab" role="tab" data-src="images/tree-mughal-dark.png" data-caption="Interactive Family Tree — Mughal Empire" type="button">Mughal Tree</button>
+          <button class="tab" role="tab" data-src="images/discover-wikidata.png" data-caption="Live Internet Discovery — Wikidata SPARQL" type="button">Wikidata Discover</button>
+          <button class="tab" role="tab" data-src="images/connected-world.png" data-caption="Connected World &amp; Cross-House Path Finder" type="button">Connected World</button>
+          <button class="tab" role="tab" data-src="images/home-light.png" data-caption="Home — Light Mica Theme" type="button">Light Mode</button>
+        </div>
+        <div class="showcase-frame" id="showcaseFrame" title="Click to enlarge">
+          <img id="showcaseImg" src="images/home-dark.png" alt="LineageAtlas Home — Dark Mica" />
+          <div class="showcase-caption" id="showcaseCaption">Home — Dark Mica (125% Display Scale)</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Key metrics">
+      <div class="stat-card">
+        <span class="stat-val">15+</span>
+        <span class="stat-label">Curated Dynasties &amp; Pantheons</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-val">244+</span>
+        <span class="stat-label">Historical Figures &amp; Biographies</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-val">10</span>
+        <span class="stat-label">Cross-House Royal Bridges</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-val">DX11</span>
+        <span class="stat-label">Native Rust &amp; GPUI GPU Rendering</span>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-head">
+        <h2>Designed for Windows 11. Built for history.</h2>
+        <p>Zero Electron bloat, zero API keys, and effortless exploration across centuries of interconnected lineages.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11"/></svg>
+          </div>
+          <h3>Native Fluent Mica UI</h3>
+          <p>Genuine DWM Mica backdrop translucency, borderless draggable titlebar with Snap Layouts, Segoe Fluent Icons, Dark &amp; Light themes, and per-monitor DPI scaling.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          </div>
+          <h3>Live Wikidata Discovery</h3>
+          <p>Browse famous world dynasties ranked by Wikipedia sitelinks, filter by region, search any royal house, and install full family trees with one click.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M12 7.5V12m0 0H6v4.5m6-4.5h6v4.5"/></svg>
+          </div>
+          <h3>Smooth GPU Tree Canvas</h3>
+          <p>Cursor-anchored wheel zoom, drag panning with momentum, viewport-culled orthogonal connectors, double-click centering, and an interactive minimap.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>
+          </div>
+          <h3>Connected World &amp; Path Finder</h3>
+          <p>View dynasties side-by-side with cross-house marriage and succession bridges. Trace shortest kinship paths with BFS (e.g., Queen Victoria ↔ Nicholas II).</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Chronological Y-Axis &amp; Timeline</h3>
+          <p>Switch between hierarchical tree layout and BCE/CE era bands. Scrub through history or press Play at 1×, 3×, or 8× speed to see who was alive and reigning.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          </div>
+          <h3>SVG &amp; High-Res PNG Export</h3>
+          <p>Export any dynasty or Connected World view as crisp vector SVG or rasterized PNG at 1×, 2×, or 3× resolution via <code>resvg</code>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="section-head">
+        <h2>Inside LineageAtlas</h2>
+        <p>Click any screenshot to inspect full resolution.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="shot" data-src="images/discover-wikidata.png" data-caption="Discover — Live Wikidata SPARQL &amp; one-click tree installation">
+          <img src="images/discover-wikidata.png" alt="Discover Lineages from Wikidata" loading="lazy" />
+          <figcaption>Wikidata Discovery — 24 live lineages</figcaption>
+        </figure>
+        <figure class="shot" data-src="images/tree-mughal-dark.png" data-caption="Mughal Empire — Interactive tree, dossier drawer, timeline &amp; minimap">
+          <img src="images/tree-mughal-dark.png" alt="Mughal Empire Family Tree" loading="lazy" />
+          <figcaption>Mughal Empire — Dark Mica</figcaption>
+        </figure>
+        <figure class="shot" data-src="images/connected-world.png" data-caption="Connected World — Cross-house BFS Path Finder (Victoria ↔ Nicholas II)">
+          <img src="images/connected-world.png" alt="Connected World and Path Finder" loading="lazy" />
+          <figcaption>Connected World &amp; Path Finder</figcaption>
+        </figure>
+        <figure class="shot" data-src="images/tree-tudor-light.png" data-caption="House of Tudor — Light Mica theme">
+          <img src="images/tree-tudor-light.png" alt="House of Tudor Light Mica" loading="lazy" />
+          <figcaption>House of Tudor — Light Mica</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="dynasties" class="section">
+      <div class="section-head">
+        <h2>15 curated dynasties &amp; pantheons — built right in</h2>
+        <p>All embedded lineages work 100% offline. Filter by region or add unlimited houses live from Wikidata.</p>
+      </div>
+      <div class="chip-bar" id="dynastyFilters">
+        <button class="chip active" data-group="All" type="button">All (15)</button>
+        <button class="chip" data-group="Europe" type="button">Europe</button>
+        <button class="chip" data-group="Asia" type="button">Asia</button>
+        <button class="chip" data-group="Ancient" type="button">Ancient</button>
+        <button class="chip" data-group="Power" type="button">Power &amp; Empires</button>
+        <button class="chip" data-group="Mythology" type="button">Mythology</button>
+      </div>
+      <div class="dynasty-grid" id="dynastyGrid"></div>
+    </section>
+
+    <section id="download" class="section">
+      <div class="section-head">
+        <h2>Get LineageAtlas for Windows</h2>
+        <p>Lightweight, native, and ready to run on Windows 11 (x64).</p>
+      </div>
+      <div class="download-grid">
+        <div class="dl-card featured">
+          <div class="dl-badge">Recommended</div>
+          <h3>Windows Installer</h3>
+          <p class="dl-meta">LineageAtlas-Setup-1.0.0.exe · 7.1 MB · Per-user install</p>
+          <ul>
+            <li>Installs cleanly to <code>%LocalAppData%\Programs\LineageAtlas</code></li>
+            <li>No administrator / UAC prompt required</li>
+            <li>Start Menu shortcut, optional Desktop icon &amp; uninstaller</li>
+          </ul>
+          <a class="primary-btn full" id="dlInstallerBtn" href="https://github.com/arianuri/LineageAtlas/releases/download/v1.0.0/LineageAtlas-Setup-1.0.0.exe">
+            Download Installer (.exe)
+          </a>
+        </div>
+        <div class="dl-card">
+          <div class="dl-badge muted">No install</div>
+          <h3>Portable Executable</h3>
+          <p class="dl-meta">LineageAtlas-Portable-1.0.0.exe · 20.1 MB · Standalone</p>
+          <ul>
+            <li>Run directly from any folder or USB drive</li>
+            <li>Custom dynasties persist in <code>%AppData%\LineageAtlas</code></li>
+            <li>Identical performance &amp; features</li>
+          </ul>
+          <a class="secondary-btn full" id="dlPortableBtn" href="https://github.com/arianuri/LineageAtlas/releases/download/v1.0.0/LineageAtlas-Portable-1.0.0.exe">
+            Download Portable (.exe)
+          </a>
+        </div>
+      </div>
+
+      <div class="smartscreen-note">
+        <strong>Windows SmartScreen note:</strong> This release is not EV code-signed. On first launch, Windows may show <em>“Unknown publisher”</em> — click <strong>More info → Run anyway</strong>.
+      </div>
+
+      <div class="build-box">
+        <div class="build-head">
+          <span>Build from source (Rust + MSVC + CMake)</span>
+          <button id="copyBuildBtn" class="ghost-btn tiny" type="button">Copy</button>
+        </div>
+        <pre><code id="buildCode">git clone https://github.com/arianuri/LineageAtlas.git
+cd LineageAtlas
+cargo test --release
+cargo build --release</code></pre>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="section-head">
+        <h2>Keyboard shortcuts</h2>
+      </div>
+      <div class="shortcut-grid">
+        <div class="sc-item"><kbd>Ctrl+K</kbd><span>Spotlight search</span></div>
+        <div class="sc-item"><kbd>Ctrl+N</kbd><span>Add / generate dynasty</span></div>
+        <div class="sc-item"><kbd>F</kbd><span>Fit tree to view</span></div>
+        <div class="sc-item"><kbd>T</kbd><span>Toggle timeline scrubber</span></div>
+        <div class="sc-item"><kbd>Space</kbd><span>Play / pause timeline</span></div>
+        <div class="sc-item"><kbd>+</kbd> / <kbd>-</kbd><span>Zoom in / out</span></div>
+        <div class="sc-item"><kbd>Arrows</kbd><span>Pan canvas</span></div>
+        <div class="sc-item"><kbd>Esc</kbd><span>Close modal / clear path</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="favicon.svg" alt="" width="20" height="20" />
+        <span>LineageAtlas</span>
+      </div>
+      <p>MIT Licensed · Built with <a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener">Zed GPUI</a> &amp; <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a></p>
+      <div class="footer-links">
+        <a href="https://github.com/arianuri/LineageAtlas" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/arianuri/LineageAtlas/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/arianuri/LineageAtlas/issues" target="_blank" rel="noopener">Issues</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" type="button" aria-label="Close preview">✕</button>
+    <img id="lbImg" src="" alt="" />
+    <div class="lb-caption" id="lbCaption"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
